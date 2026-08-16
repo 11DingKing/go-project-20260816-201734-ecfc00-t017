@@ -1,0 +1,13 @@
+{
+  "server": {
+    "port": 51845,
+    "read_timeout_seconds": 15,
+    "write_timeout_seconds": 15
+  },
+  "worker": {
+    "inventory_scan_interval_seconds": 30,
+    "retransmit_interval_seconds": 10,
+    "offline_review_threshold_minutes": 120,
+    "signal_report_sla_minutes": 10
+  }
+}
